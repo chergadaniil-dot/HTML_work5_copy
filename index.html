@@ -1,193 +1,126 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tri-O — Многоцелевой шаблон</title>
-    <!-- Рабочие ссылки на Bootstrap 5 и иконки -->
-    <link href="https://jsdelivr.net" rel="stylesheet">
-    <link rel="stylesheet" href="https://jsdelivr.net">
-    <!-- Шрифт Montserrat / Open Sans как в оригинале -->
-    <link href="https://googleapis.com" rel="stylesheet">
-    
-    <style>
-        body {
-            font-family: 'Montserrat', sans-serif;
-            color: #222;
-        }
-        /* Слайдер во весь экран */
-        .hero-slide {
-            height: 100vh;
-            min-height: 550px;
-            background-size: cover;
-            background-position: center;
-            position: relative;
-        }
-        .hero-slide .overlay {
-            position: absolute;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.55);
-        }
-        .carousel-caption {
-            z-index: 2;
-            bottom: 0;
-            top: 0;
-        }
-        /* Карточки портфолио */
-        .portfolio-item {
-            cursor: pointer;
-            aspect-ratio: 4 / 3;
-        }
-        .portfolio-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s ease;
-        }
-        .portfolio-item:hover img {
-            transform: scale(1.08);
-        }
-        .portfolio-overlay {
-            position: absolute;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.78);
-            opacity: 0;
-            transition: opacity 0.3s ease;
-        }
-        .portfolio-item:hover .portfolio-overlay {
-            opacity: 1;
-        }
-        /* Карточки команды */
-        .team-img {
-            width: 100%;
-            height: 320px;
-            object-fit: cover;
-        }
-    </style>
-</head>
-<body>
-
-    <!-- 1. ШАПКА САЙТА (Плавная прокрутка по главной странице) -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top py-3 shadow-sm">
+    <!-- 5. ПОРТФОЛИО -->
+    <section id="portfolio">
         <div class="container">
-            <a class="navbar-brand fw-bold fs-3 tracking-wider" href="#home">TRI-O</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav gap-3 text-uppercase small fw-semibold">
-                    <li class="nav-item"><a class="nav-link active" href="#home">Главная</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">Преимущества</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#portfolio">Портфолио</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#reviews">Отзывы</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#blog">Блог</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#team">Команда</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
-                </ul>
+            <div class="section-title">
+                <h2>Портфолио</h2>
+                <p>Выберите из широкого спектра макетов, чтобы создать свою витрину работ.</p>
             </div>
-        </div>
-    </nav>
-
-    <!-- 2. ГЛАВНЫЙ СЛАЙДЕР -->
-    <header id="home" class="carousel slide" data-bs-ride="carousel">
-        <div class="carousel-inner">
-            <div class="carousel-item active hero-slide" style="background-image: url('https://unsplash.com');">
-                <div class="overlay"></div>
-                <div class="carousel-caption d-flex flex-column justify-content-center align-items-center">
-                    <h1 class="display-2 fw-bold text-uppercase mb-3">Bold Design</h1>
-                    <p class="lead mb-4 w-75">Адаптивный и современный шаблон, который выглядит профессионально на любых экранах.</p>
-                    <a href="#about" class="btn btn-light btn-lg px-5 py-3 rounded-0 text-uppercase fw-semibold fs-6">Узнать больше</a>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <img src="https://htmldemo.net" alt="Tri-O Typeface">
+                    <div class="portfolio-overlay">
+                        <h3>Tri-O Typeface</h3>
+                        <p>Дизайн / Типографика</p>
+                    </div>
                 </div>
-            </div>
-            <div class="carousel-item hero-slide" style="background-image: url('https://unsplash.com');">
-                <div class="overlay"></div>
-                <div class="carousel-caption d-flex flex-column justify-content-center align-items-center">
-                    <h1 class="display-2 fw-bold text-uppercase mb-3">Trendy Design</h1>
-                    <p class="lead mb-4 w-75">Интеграция брендов в создание контента и интерактивный дизайн.</p>
-                    <a href="#portfolio" class="btn btn-light btn-lg px-5 py-3 rounded-0 text-uppercase fw-semibold fs-6">Смотреть работы</a>
+                <div class="portfolio-card">
+                    <img src="https://htmldemo.net" alt="Featured Chairs">
+                    <div class="portfolio-overlay">
+                        <h3>Featured Chairs</h3>
+                        <p>Предметный дизайн</p>
+                    </div>
                 </div>
-            </div>
-            <div class="carousel-item hero-slide" style="background-image: url('https://unsplash.com');">
-                <div class="overlay"></div>
-                <div class="carousel-caption d-flex flex-column justify-content-center align-items-center">
-                    <h1 class="display-2 fw-bold text-uppercase mb-3">Minimalism</h1>
-                    <p class="lead mb-4 w-75">Создаем цифровой опыт, который вызывает эмоции и запоминается пользователям.</p>
-                    <a href="#contact" class="btn btn-light btn-lg px-5 py-3 rounded-0 text-uppercase fw-semibold fs-6">Связаться с нами</a>
-                </div>
-            </div>
-        </div>
-        <button class="carousel-control-prev" type="button" data-bs-target="#home" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon"></span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#home" data-bs-slide="next">
-            <span class="carousel-control-next-icon"></span>
-        </button>
-    </header>
-
-    <!-- 3. ДОБРО ПОЖАЛОВАТЬ И ПРЕИМУЩЕСТВА -->
-    <section id="about" class="py-5 my-5">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="fw-bold mb-3">Добро пожаловать в Tri-O</h2>
-                <p class="text-muted mx-auto" style="max-width: 650px;">Tri-O — это мощный, адаптивный и стильный многоцелевой шаблон на базе Bootstrap 5. Выведите свой веб-сайт на новый уровень.</p>
-            </div>
-            <div class="row g-4 text-center pt-3">
-                <div class="col-md-3">
-                    <i class="bi bi-layers fs-1 mb-3 d-block text-dark"></i>
-                    <h5 class="fw-bold">Бесплатные плагины</h5>
-                    <p class="text-muted small">Важные инструменты и слайдеры уже включены в базовую сборку.</p>
-                </div>
-                <div class="col-md-3">
-                    <i class="bi bi-eye fs-1 mb-3 d-block text-dark"></i>
-                    <h5 class="fw-bold">Pixel-Perfect дизайн</h5>
-                    <p class="text-muted small">Выверенная сетка и типографика привлекают и удерживают внимание.</p>
-                </div>
-                <div class="col-md-3">
-                    <i class="bi bi-sliders fs-1 mb-3 d-block text-dark"></i>
-                    <h5 class="fw-bold">Гибкая настройка</h5>
-                    <p class="text-muted small">Легко изменять цвета, шрифты и блоки под любую задачу бизнеса.</p>
-                </div>
-                <div class="col-md-3">
-                    <i class="bi bi-grid-1x2 fs-1 mb-3 d-block text-dark"></i>
-                    <h5 class="fw-bold">Множество макетов</h5>
-                    <p class="text-muted small">Большой выбор готовых секций для креативного портфолио и витрины.</p>
+                <div class="portfolio-card">
+                    <img src="https://htmldemo.net" alt="Creative Style">
+                    <div class="portfolio-overlay">
+                        <h3>Creative Style</h3>
+                        <p>Фотография</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 4. СЧЕТЧИКИ СТАТИСТИКИ -->
-    <section class="bg-dark text-white py-5">
-        <div class="container py-3">
-            <div class="row text-center g-4">
-                <div class="col-md-3">
-                    <h2 class="display-4 fw-bold counter" data-target="1540">0</h2>
-                    <p class="text-uppercase small text-secondary mb-0">Рабочих часов</p>
+    <!-- 6. БЛОГ -->
+    <section id="blog" class="bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Блог</h2>
+                <p>Последние новости, статьи о дизайне и заметки нашей студии.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="info-card">
+                    <div class="info-card-body">
+                        <small>9 марта 2026</small>
+                        <h4>Работай со страстью</h4>
+                        <p>Как находить вдохновение в повседневных задачах и создавать проекты, которыми хочется гордиться.</p>
+                    </div>
                 </div>
-                <div class="col-md-3">
-                    <h2 class="display-4 fw-bold counter" data-target="320">0</h2>
-                    <p class="text-uppercase small text-secondary mb-0">Довольных клиентов</p>
+                <div class="info-card">
+                    <div class="info-card-body">
+                        <small>10 марта 2026</small>
+                        <h4>Звуковой дизайн в вебе</h4>
+                        <p>Разбираем, как аудиовизуальные эффекты меняют пользовательский опыт на современных сайтах.</p>
+                    </div>
                 </div>
-                <div class="col-md-3">
-                    <h2 class="display-4 fw-bold counter" data-target="480">0</h2>
-                    <p class="text-uppercase small text-secondary mb-0">Завершенных проектов</p>
-                </div>
-                <div class="col-md-3">
-                    <h2 class="display-4 fw-bold counter" data-target="990">0</h2>
-                    <p class="text-uppercase small text-secondary mb-0">Чашек кофе</p>
+                <div class="info-card">
+                    <div class="info-card-body">
+                        <small>12 марта 2026</small>
+                        <h4>Время и пространство</h4>
+                        <p>Новый фотопроект нашей студии исследует минимализм в современной городской архитектуре.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 5. ПОРТФОЛИО (6 работ как в оригинале) -->
-    <section id="portfolio" class="py-5 my-5">
+    <!-- 7. КОМАНДА -->
+    <section id="team">
         <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="fw-bold mb-3">Портфолио</h2>
-                <p class="text-muted mx-auto" style="max-width: 600px;">Выберите из широкого спектра макетов портфолио, чтобы создать собственную витрину работ.</p>
+            <div class="section-title">
+                <h2>Наша команда</h2>
+                <p>Мы креативное агентство, создающее новые бренды и обновляющее существующие.</p>
             </div>
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="portfolio-item position-relative overflow-hidden">
-                        <img src="https://unsplash.com" alt="Tri-O Typeface">
+            <div class="cards-grid">
+                <div class="info-card">
+                    <img src="https://htmldemo.net" alt="Участник 1">
+                    <div class="info-card-body">
+                        <h4>Анна Смирнова</h4>
+                        <small>Маркетолог</small>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <img src="https://htmldemo.net" alt="Участник 2">
+                    <div class="info-card-body">
+                        <h4>Максим Волков</h4>
+                        <small>Арт-директор</small>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <img src="https://htmldemo.net" alt="Участник 3">
+                    <div class="info-card-body">
+                        <h4>Елена Ковалева</h4>
+                        <small>Веб-дизайнер</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. ФУТЕР -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>TRI-O</h4>
+                    <p>Многоцелевой адаптивный шаблон. Создаем выразительные цифровые продукты и сайты.</p>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <p>г. Москва, ул. Примерная, д. 10</p>
+                    <p>Тел: +7 (999) 123-45-67</p>
+                    <p>Email: info@trio-studio.ru</p>
+                </div>
+                <div>
+                    <h4>Навигация</h4>
+                    <p>Главная • Преимущества • Портфолио • Блог</p>
+                </div>
+            </div>
+            <div class="copyright">
+                Copyright © TRI-O — Курсовая работа. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
