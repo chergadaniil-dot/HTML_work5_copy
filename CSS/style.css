@@ -24,7 +24,7 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    background: rgba(20, 20, 20, 0.95);
+    background: rgba(0, 0, 0, 0.35);
     padding: 18px 0;
     z-index: 1000;
 }
@@ -67,7 +67,7 @@ body {
     height: 100vh;
     min-height: 550px;
     background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-                url('https://htmldemo.net') center/cover no-repeat;
+    url('https://htmldemo.net') center/cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
