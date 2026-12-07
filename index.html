@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tri-O — Многоцелевой шаблон (Курсовая работа)</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="https://jsdelivr.net">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">TRI-O</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">О нас</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Портфолио</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#team">Команда</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#blog">Блог</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active hero-slide" style="background-image: url('https://unsplash.com');">
+                <div class="overlay"></div>
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                    <h1 class="display-2 fw-bold text-uppercase">Bold Design</h1>
+                    <p class="lead mb-4">Адаптивный и современный дизайн для любых устройств и экранов.</p>
+                    <div><a href="#about" class="btn btn-light btn-lg px-4 rounded-0">Узнать больше</a></div>
+                </div>
+            </div>
+            <div class="carousel-item hero-slide" style="background-image: url('https://unsplash.com');">
+                <div class="overlay"></div>
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                    <h1 class="display-2 fw-bold text-uppercase">Trendy Design</h1>
+                    <p class="lead mb-4">Интеграция брендов в создание контента и интерактивный дизайн.</p>
+                    <div><a href="#portfolio" class="btn btn-light btn-lg px-4 rounded-0">Смотреть работы</a></div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#home" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#home" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </header>
+  
+    <section id="about" class="py-5 my-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Добро пожаловать в Tri-O</h2>
+                <p class="text-muted w-75 mx-auto">Мощный, отзывчивый и трендовый многоцелевой шаблон. Выведите свой веб-сайт на новый уровень.</p>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-3">
+                    <i class="bi bi-layers fs-1 mb-3 d-block"></i>
+                    <h5>Бесплатные плагины</h5>
+                    <p class="text-muted small">Важные инструменты уже включены в базовую сборку проекта.</p>
+                </div>
+                <div class="col-md-3">
+                    <i class="bi bi-eye fs-1 mb-3 d-block"></i>
+                    <h5>Pixel-Perfect дизайн</h5>
+                    <p class="text-muted small">Продуманная сетка и типографика привлекают внимание посетителей.</p>
+                </div>
+                <div class="col-md-3">
+                    <i class="bi bi-sliders fs-1 mb-3 d-block"></i>
+                    <h5>Гибкая настройка</h5>
+                    <p class="text-muted small">Легко изменять цвета, шрифты и блоки под любую задачу.</p>
+                </div>
+                <div class="col-md-3">
+                    <i class="bi bi-grid-1x2 fs-1 mb-3 d-block"></i>
+                    <h5>Множество макетов</h5>
+                    <p class="text-muted small">Десятки готовых секций для портфолио, магазина и блога.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. СЧЕТЧИКИ СТАТИСТИКИ (COUNTERS) -->
+    <section class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md-3">
+                    <h2 class="display-4 fw-bold counter" data-target="1540">0</h2>
+                    <p class="text-uppercase small text-secondary">Рабочих часов</p>
+                </div>
+                <div class="col-md-3">
+                    <h2 class="display-4 fw-bold counter" data-target="320">0</h2>
+                    <p class="text-uppercase small text-secondary">Довольных клиентов</p>
+                </div>
+                <div class="col-md-3">
+                    <h2 class="display-4 fw-bold counter" data-target="480">0</h2>
+                    <p class="text-uppercase small text-secondary">Завершенных проектов</p>
+                </div>
+                <div class="col-md-3">
+                    <h2 class="display-4 fw-bold counter" data-target="990">0</h2>
+                    <p class="text-uppercase small text-secondary">Чашек кофе</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-5 my-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Портфолио</h2>
+                <p class="text-muted">Выберите из широкого спектра макетов, чтобы создать свою витрину работ.</p>
+            </div>
+            <div class="row g-4">
+                <!-- Карточка 1 -->
+                <div class="col-md-4">
+                    <div class="portfolio-item position-relative overflow-hidden">
+                        <img src="https://unsplash.com" class="img-fluid w-100" alt="Работа 1">
+                        <div class="portfolio-overlay d-flex flex-column justify-content-center align-items-center text-white">
+                            <h5>Tri-O Typeface</h5>
+                            <p class="small">Дизайн / Типографика</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="portfolio-item position-relative overflow-hidden">
+                        <img src="https://unsplash.com" class="img-fluid w-100" alt="Работа 2">
+                        <div class="portfolio-overlay d-flex flex-column justify-content-center align-items-center text-white">
+                            <h5>Featured Chairs</h5>
+                            <p class="small">Предметный дизайн</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="portfolio-item position-relative overflow-hidden">
+                        <img src="https://unsplash.com" class="img-fluid w-100" alt="Работа 3">
+                        <div class="portfolio-overlay d-flex flex-column justify-content-center align-items-center text-white">
+                            <h5>Creative Style</h5>
+                            <p class="small">Фотография</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="team" class="bg-light py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Наша команда</h2>
+                <p class="text-muted">Мы креативное агентство, стремящееся к совершенству.</p>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <img src="https://unsplash.com" class="img-fluid mb-3" alt="Участник">
+                    <h5 class="mb-0">Анна Смирнова</h5>
+                    <small class="text-muted">Арт-директор</small>
+                </div>
+                <div class="col-md-4">
+                    <img src="https://unsplash.com" class="img-fluid mb-3" alt="Участник">
+                    <h5 class="mb-0">Максим Волков</h5>
+                    <small class="text-muted">Frontend-разработчик</small>
+                </div>
+                <div class="col-md-4">
