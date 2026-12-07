@@ -66,8 +66,8 @@ body {
 .hero {
     height: 100vh;
     min-height: 550px;
-    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
-    url('https://htmldemo.net') center/cover no-repeat;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+                url('../img/hero.jpg') center/cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -75,6 +75,7 @@ body {
     color: #fff;
     padding: 0 20px;
 }
+
 
 
 .hero h1 {
