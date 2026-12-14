@@ -282,10 +282,61 @@ section { padding: 95px 0; }
 
 /* 6. Отзыв */
 .testimonial-sec {
-    background: #f4f4f4;
-    padding: 100px 0;
+    position: relative;
 }
 
+.testi-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #999;
+    cursor: pointer;
+    padding: 15px;
+    transition: color 0.3s;
+}
+
+.testi-arrow:hover { color: #222; }
+.testi-arrow.prev { left: 40px; }
+.testi-arrow.next { right: 40px; }
+
+.testi-slide { display: none; }
+.testi-slide.active { display: block; animation: fadeIn 0.4s ease; }
+
+/* Точки переключения в блоге */
+.blog-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.blog-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #ccc;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.blog-dot.active { background: #222; }
+
+.blog-slide { display: none; }
+.blog-slide.active {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
 .testimonial-box {
     max-width: 780px;
     margin: 0 auto;
