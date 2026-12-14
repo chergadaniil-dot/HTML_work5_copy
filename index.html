@@ -197,7 +197,7 @@
         <button class="testi-arrow next" onclick="changeTesti(1)">&rarr;</button>
     </section>
 
-    <!-- 7. БЛОГ (Листающиеся карточки по точкам) -->
+      <!-- 7. БЛОГ (3 точки переключения, как в оригинале) -->
     <section id="blog" class="blog-sec">
         <div class="container">
             <div class="section-header">
@@ -205,6 +205,57 @@
                 <p>Meet excellent blog styles with lots of new features and beautiful easy-to-use layouts.</p>
                 <div class="yellow-line"></div>
             </div>
+
+            <!-- Точка 1: Карточки 1 и 2 -->
+            <div class="blog-slide active">
+                <div class="blog-card">
+                    <h3>Work Passionately</h3>
+                    <span class="blog-date">&#9719; March 9, 2022</span>
+                    <p>Happiness is the universal feeling we all aspire to experience more of, yet, we can be an angry, moody, depressed bunch, can't</p>
+                </div>
+                <div class="blog-card">
+                    <h3>Creating electronic beats in the Malaysian Rainforest's</h3>
+                    <span class="blog-date">&#9719; March 10, 2022</span>
+                    <p>I have no age. I carry my years without submitting to the regimen of time and its chronology of dates and seasons</p>
+                </div>
+            </div>
+
+            <!-- Точка 2: Карточки 2 и 3 -->
+            <div class="blog-slide">
+                <div class="blog-card">
+                    <h3>Creating electronic beats in the Malaysian Rainforest's</h3>
+                    <span class="blog-date">&#9719; March 10, 2022</span>
+                    <p>I have no age. I carry my years without submitting to the regimen of time and its chronology of dates and seasons</p>
+                </div>
+                <div class="blog-card">
+                    <h3>Photographer's latest project reexamines time and space</h3>
+                    <span class="blog-date">&#9719; March 10, 2022</span>
+                    <p>I have no age. I carry my years without submitting to the regimen of time and its chronology of dates and seasons</p>
+                </div>
+            </div>
+
+            <!-- Точка 3: Карточки 3 и 1 -->
+            <div class="blog-slide">
+                <div class="blog-card">
+                    <h3>Photographer's latest project reexamines time and space</h3>
+                    <span class="blog-date">&#9719; March 10, 2022</span>
+                    <p>I have no age. I carry my years without submitting to the regimen of time and its chronology of dates and seasons</p>
+                </div>
+                <div class="blog-card">
+                    <h3>Work Passionately</h3>
+                    <span class="blog-date">&#9719; March 9, 2022</span>
+                    <p>Happiness is the universal feeling we all aspire to experience more of, yet, we can be an angry, moody, depressed bunch, can't</p>
+                </div>
+            </div>
+
+            <!-- 3 точки переключения -->
+            <div class="blog-dots">
+                <button class="blog-dot active" onclick="showBlog(0)"></button>
+                <button class="blog-dot" onclick="showBlog(1)"></button>
+                <button class="blog-dot" onclick="showBlog(2)"></button>
+            </div>
+        </div>
+    </section>
 
             <!-- Страница 1 блога -->
             <div class="blog-slide active">
