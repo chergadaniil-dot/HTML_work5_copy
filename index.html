@@ -317,5 +317,25 @@
         </div>
     </footer>
 
+    <script>
+        // Переключение отзывов стрелками
+        let testiIndex = 0;
+        function changeTesti(step) {
+            const slides = document.querySelectorAll('.testi-slide');
+            slides[testiIndex].classList.remove('active');
+            testiIndex = (testiIndex + step + slides.length) % slides.length;
+            slides[testiIndex].classList.add('active');
+        }
+
+        // Переключение страниц блога по точкам
+        function showBlog(index) {
+            const slides = document.querySelectorAll('.blog-slide');
+            const dots = document.querySelectorAll('.blog-dot');
+            slides.forEach((s, i) => {
+                s.classList.toggle('active', i === index);
+                dots[i].classList.toggle('active', i === index);
+            });
+        }
+    </script>
 </body>
 </html>
