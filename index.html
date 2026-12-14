@@ -1,65 +1,80 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tri-O — Многоцелевой шаблон</title>
-    <!-- Подключаем ваш файл из папки CSS -->
+    <title>Tri-O — Multipurpose Bootstrap 5 Template</title>
     <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
 
     <!-- 1. ШАПКА САЙТА -->
     <nav class="navbar">
-        <div class="container">
-            <a href="#home" class="logo">TRI-O</a>
-            <ul class="nav-links">
-                <li><a href="#home">Главная</a></li>
-                <li><a href="#about">Преимущества</a></li>
-                <li><a href="#portfolio">Портфолио</a></li>
-                <li><a href="#blog">Блог</a></li>
-                <li><a href="#team">Команда</a></li>
-                <li><a href="#contact">Контакты</a></li>
-            </ul>
-        </div>
+        <a href="#home" class="logo">TRI-O</a>
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">PAGES</a></li>
+            <li><a href="#portfolio">PORTFOLIO</a></li>
+            <li><a href="#testimonial">REVIEWS</a></li>
+            <li><a href="#blog">BLOG</a></li>
+            <li><a href="#team">TEAM</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
     </nav>
 
-    <!-- 2. ГЛАВНЫЙ ЭКРАН -->
+    <!-- 2. ГЛАВНЫЙ ЭКРАН (HERO) -->
     <header id="home" class="hero">
+        <a href="#contact" class="hero-arrow left">&lt;</a>
         <div>
-            <h1>Bold Design</h1>
-            <p>Адаптивный и современный шаблон, который выглядит профессионально на любых устройствах и экранах.</p>
-            <a href="#about" class="btn">Узнать больше</a>
+            <h1>TRENDY DESIGN</h1>
+            <p>Integration of brands into content creation &amp; activation, experience &amp; interactive design.</p>
+            <a href="#about" class="btn-white">DISCOVER MORE</a>
         </div>
+        <a href="#about" class="hero-arrow right">&gt;</a>
     </header>
 
-    <!-- 3. ДОБРО ПОЖАЛОВАТЬ И ПРЕИМУЩЕСТВА -->
+    <!-- 3. WELCOME YOU TO TRI-O (Монитор слева + 4 пункта справа) -->
     <section id="about">
         <div class="container">
-            <div class="section-title">
-                <h2>Добро пожаловать в Tri-O</h2>
-                <p>Мощный, отзывчивый и трендовый многоцелевой шаблон. Выведите свой веб-сайт на новый уровень.</p>
+            <div class="section-header">
+                <h2>WELCOME YOU TO TRI-O</h2>
+                <p>Tri-O is a powerful, responsive and trendy multipurpose bootstrap template. Bring your website to a new level with Tri-O.</p>
+                <div class="yellow-line"></div>
             </div>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">❖</div>
-                    <h3>Бесплатные плагины</h3>
-                    <p>Важные инструменты и слайдеры уже включены в базовую сборку проекта.</p>
+
+            <div class="welcome-layout">
+                <div class="welcome-img">
+                    <img src="img/home1-about.png" alt="Tri-O Studio">
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">◈</div>
-                    <h3>Pixel-Perfect дизайн</h3>
-                    <p>Продуманная сетка и типографика привлекают внимание посетителей.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">⚙</div>
-                    <h3>Гибкая настройка</h3>
-                    <p>Легко изменять цвета, шрифты и блоки под любую задачу бизнеса.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">⊞</div>
-                    <h3>Множество макетов</h3>
-                    <p>Десятки готовых секций для креативного портфолио, магазина и блога.</p>
+                <div class="features-2x2">
+                    <div class="feature-box">
+                        <div class="feature-icon">❖</div>
+                        <div>
+                            <h4>FREE PLUGINS INCLUDED</h4>
+                            <p>Important plugins are included and free Lorem ipsum dolor sit amet in Tri-O: Essential Grid Slider Revolution, Has Composer.</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">❏</div>
+                        <div>
+                            <h4>PIXEL-PERFECT DESIGN</h4>
+                            <p>With in-depth sparkling design, Tri-O decides your successes ileam dolor sit abet in catching visitors' eyes and satisfying them.</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">❐</div>
+                        <div>
+                            <h4>HIGHLY CUSTOMIZABLE</h4>
+                            <p>One of our pride - this feature will change everything Lorem ipsum dolor from now on, it's easy to customize your site.</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">◈</div>
+                        <div>
+                            <h4>LOADS OF LAYOUTS</h4>
+                            <p>Lots of incredible layouts were designed for your creativity ilium dolor sit amen Feel free to choose your favorite one.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -70,148 +85,21 @@
         <div class="container">
             <div class="counters-grid">
                 <div>
-                    <div class="counter-num">1540</div>
-                    <div class="counter-label">Рабочих часов</div>
+                    <div class="counter-val">770</div>
+                    <div class="counter-title">WORKING HOURS</div>
                 </div>
                 <div>
-                    <div class="counter-num">320</div>
-                    <div class="counter-label">Довольных клиентов</div>
+                    <div class="counter-val">90%</div>
+                    <div class="counter-title">HAPPY CUSTOMERS</div>
                 </div>
                 <div>
-                    <div class="counter-num">480</div>
-                    <div class="counter-label">Завершенных проектов</div>
+                    <div class="counter-val">40+</div>
+                    <div class="counter-title">PROJECTS DONE</div>
                 </div>
                 <div>
-                    <div class="counter-num">990</div>
-                    <div class="counter-label">Чашек кофе</div>
+                    <div class="counter-val">12,999</div>
+                    <div class="counter-title">CUPS COFFEE</div>
                 </div>
             </div>
         </div>
     </section>
-
-    <!-- 5. ПОРТФОЛИО -->
-    <section id="portfolio">
-        <div class="container">
-            <div class="section-title">
-                <h2>Портфолио</h2>
-                <p>Выберите из широкого спектра макетов, чтобы создать свою витрину работ.</p>
-            </div>
-            <div class="portfolio-grid">
-                <div class="portfolio-card">
-                    <img src="img/home1-port-img-1.jpg" alt="Tri-O Typeface">
-                    <div class="portfolio-overlay">
-                        <h3>Tri-O Typeface</h3>
-                        <p>Дизайн / Типографика</p>
-                    </div>
-                </div>
-                <div class="portfolio-card">
-                    <img src="img/home1-port-img-2.jpg" alt="Featured Chairs">
-                    <div class="portfolio-overlay">
-                        <h3>Featured Chairs</h3>
-                        <p>Предметный дизайн</p>
-                    </div>
-                </div>
-                <div class="portfolio-card">
-                    <img src="img/home1-port-img-3.jpg" alt="Creative Style">
-                    <div class="portfolio-overlay">
-                        <h3>Creative Style</h3>
-                        <p>Фотография</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. БЛОГ -->
-    <section id="blog" class="bg-light">
-        <div class="container">
-            <div class="section-title">
-                <h2>Блог</h2>
-                <p>Последние новости, статьи о дизайне и заметки нашей студии.</p>
-            </div>
-            <div class="cards-grid">
-                <div class="info-card">
-                    <div class="info-card-body">
-                        <small>9 марта 2026</small>
-                        <h4>Работай со страстью</h4>
-                        <p>Как находить вдохновение в повседневных задачах и создавать проекты, которыми хочется гордиться.</p>
-                    </div>
-                </div>
-                <div class="info-card">
-                    <div class="info-card-body">
-                        <small>10 марта 2026</small>
-                        <h4>Звуковой дизайн в вебе</h4>
-                        <p>Разбираем, как аудиовизуальные эффекты меняют пользовательский опыт на современных сайтах.</p>
-                    </div>
-                </div>
-                <div class="info-card">
-                    <div class="info-card-body">
-                        <small>12 марта 2026</small>
-                        <h4>Время и пространство</h4>
-                        <p>Новый фотопроект нашей студии исследует минимализм в современной городской архитектуре.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 7. КОМАНДА -->
-    <section id="team">
-        <div class="container">
-            <div class="section-title">
-                <h2>Наша команда</h2>
-                <p>Мы креативное агентство, создающее новые бренды и обновляющее существующие.</p>
-            </div>
-            <div class="cards-grid">
-                <div class="info-card">
-                    <img src="img/team-mem-01.jpg" alt="Анна Смирнова">
-                    <div class="info-card-body">
-                        <h4>Анна Смирнова</h4>
-                        <small>Маркетолог</small>
-                    </div>
-                </div>
-                <div class="info-card">
-                    <img src="img/team-mem-02.jpg" alt="Максим Волков">
-                    <div class="info-card-body">
-                        <h4>Максим Волков</h4>
-                        <small>Арт-директор</small>
-                    </div>
-                </div>
-                <div class="info-card">
-                    <img src="img/team-mem-03.jpg" alt="Елена Ковалева">
-                    <div class="info-card-body">
-                        <h4>Елена Ковалева</h4>
-                        <small>Веб-дизайнер</small>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 8. ФУТЕР -->
-    <footer id="contact">
-        <div class="container">
-            <div class="footer-grid">
-                <div>
-                    <h4>TRI-O</h4>
-                    <p>Многоцелевой адаптивный шаблон. Создаем выразительные цифровые продукты и сайты.</p>
-                </div>
-                <div>
-                    <h4>Контакты</h4>
-                    <p>г. Москва, ул. Примерная, д. 10</p>
-                    <p>Тел: +7 (999) 123-45-67</p>
-                    <p>Email: info@trio-studio.ru</p>
-                </div>
-                <div>
-                    <h4>Навигация</h4>
-                    <p>Главная • Преимущества • Портфолио • Блог</p>
-                </div>
-            </div>
-            <div class="copyright">
-                Copyright © TRI-O — Курсовая работа. Все права защищены.
-            </div>
-        </div>
-    </footer>
-
-</body>
-</html>
