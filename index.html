@@ -166,19 +166,38 @@
         </div>
     </section>
 
-    <!-- 6. ОТЗЫВЫ -->
+       <!-- 6. ОТЗЫВЫ (Листающийся слайдер) -->
     <section id="testimonial" class="testimonial-sec">
+        <button class="testi-arrow prev" onclick="changeTesti(-1)">&larr;</button>
         <div class="container">
             <div class="testimonial-box">
-                <img src="img/testimonial-1.jpg" alt="Jessica Jung">
-                <p class="testimonial-text">&ldquo; This is absolutely the best theme I have ever used. The design quality is exquisite. Their response time is unheard of.</p>
-                <div class="yellow-line-left"></div>
-                <div class="testimonial-author">JESSICA JUNG <span>Graphic Design</span></div>
+                <!-- Слайд 1 -->
+                <div class="testi-slide active">
+                    <img src="img/testimonial-1.jpg" alt="Jessica Jung">
+                    <p class="testimonial-text">&ldquo; This is absolutely the best theme I have ever used. The design quality is exquisite. Their response time is unheard of.&rdquo;</p>
+                    <div class="yellow-line-left"></div>
+                    <div class="testimonial-author">JESSICA JUNG <span>Graphic Design</span></div>
+                </div>
+                <!-- Слайд 2 -->
+                <div class="testi-slide">
+                    <img src="img/testimonial-2.jpg" alt="Ken Wheeler">
+                    <p class="testimonial-text">&ldquo; This is absolutely the best theme I have ever used. The design quality is exquisite. Their response time is unheard of.&rdquo;</p>
+                    <div class="yellow-line-left"></div>
+                    <div class="testimonial-author">KEN WHEELER <span>JavaScript Dev</span></div>
+                </div>
+                <!-- Слайд 3 -->
+                <div class="testi-slide">
+                    <img src="img/testimonial-3.jpg" alt="Sokina Begum">
+                    <p class="testimonial-text">&ldquo; Clean code and flexible Bootstrap structure allowed us to launch our studio website in just a couple of hours.&rdquo;</p>
+                    <div class="yellow-line-left"></div>
+                    <div class="testimonial-author">SOKINA BEGUM <span>Front End</span></div>
+                </div>
             </div>
         </div>
+        <button class="testi-arrow next" onclick="changeTesti(1)">&rarr;</button>
     </section>
 
-    <!-- 7. БЛОГ -->
+    <!-- 7. БЛОГ (Листающиеся карточки по точкам) -->
     <section id="blog" class="blog-sec">
         <div class="container">
             <div class="section-header">
@@ -187,7 +206,8 @@
                 <div class="yellow-line"></div>
             </div>
 
-            <div class="blog-grid">
+            <!-- Страница 1 блога -->
+            <div class="blog-slide active">
                 <div class="blog-card">
                     <h3>Work Passionately</h3>
                     <span class="blog-date">&#9719; March 9, 2022</span>
@@ -199,8 +219,29 @@
                     <p>I have no age. I carry my years without submitting to the regimen of time and its chronology of dates and seasons</p>
                 </div>
             </div>
+
+            <!-- Страница 2 блога -->
+            <div class="blog-slide">
+                <div class="blog-card">
+                    <h3>Creating electronic beats in the Malaysian Rainforest's</h3>
+                    <span class="blog-date">&#9719; March 10, 2022</span>
+                    <p>I have no age. I carry my years without submitting to the regimen of time and its chronology of dates and seasons</p>
+                </div>
+                <div class="blog-card">
+                    <h3>Photographer's latest project reexamines time and space</h3>
+                    <span class="blog-date">&#9719; March 10, 2022</span>
+                    <p>I have no age. I carry my years without submitting to the regimen of time and its chronology of dates and seasons</p>
+                </div>
+            </div>
+
+            <!-- Точки переключения -->
+            <div class="blog-dots">
+                <button class="blog-dot active" onclick="showBlog(0)"></button>
+                <button class="blog-dot" onclick="showBlog(1)"></button>
+            </div>
         </div>
     </section>
+
 
     <!-- 8. КОМАНДА -->
     <section id="team" class="team-sec">
