@@ -380,25 +380,31 @@
         </div>
     </footer>
 
-    <script>
-        // Переключение отзывов стрелками
-        let testiIndex = 0;
-        function changeTesti(step) {
-            const slides = document.querySelectorAll('.testi-slide');
-            slides[testiIndex].classList.remove('active');
-            testiIndex = (testiIndex + step + slides.length) % slides.length;
-            slides[testiIndex].classList.add('active');
+     <script>
+        let heroIdx = 0;
+        function changeHero(step) {
+            const slides = document.querySelectorAll('.hero-slide');
+            slides[heroIdx].classList.remove('active');
+            heroIdx = (heroIdx + step + slides.length) % slides.length;
+            slides[heroIdx].classList.add('active');
         }
 
-        // Переключение страниц блога по точкам
+        let testiIdx = 0;
+        function changeTesti(step) {
+            const track = document.querySelector('.testi-track');
+            const total = document.querySelectorAll('.testi-slide').length;
+            testiIdx = (testiIdx + step + total) % total;
+            track.style.transform = `translateX(-${testiIdx * 100}%)`;
+        }
+
         function showBlog(index) {
-            const slides = document.querySelectorAll('.blog-slide');
+            const track = document.querySelector('.blog-track');
             const dots = document.querySelectorAll('.blog-dot');
-            slides.forEach((s, i) => {
-                s.classList.toggle('active', i === index);
-                dots[i].classList.toggle('active', i === index);
-            });
+            track.style.transform = `translateX(-${index * 100}%)`;
+            dots.forEach((d, i) => d.classList.toggle('active', i === index));
         }
     </script>
+</body>
+
 </body>
 </html>
