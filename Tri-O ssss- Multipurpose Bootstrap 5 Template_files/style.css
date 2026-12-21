@@ -12644,3 +12644,24 @@ Start Demo Panel Style CSS
 .demo-fix .demo-overlay {
   display: block;
 }
+/* Принудительный показ главного экрана (Hero) без блокировки Slider Revolution */
+.slider-area,
+.rev_slider_wrapper,
+#rev_slider_1_1_wrapper,
+#rev_slider_1_1 {
+    min-height: 100vh !important;
+    background: linear-gradient(rgba(0, 0, 0, 0.42), rgba(0, 0, 0, 0.42)),
+                url('classic-agency.jpg') center/cover no-repeat !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.tp-caption,
+.rev_slider li {
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.header-area.transparent-header {
+    background: rgba(0, 0, 0, 0.35) !important;
+}
