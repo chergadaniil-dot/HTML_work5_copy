@@ -12665,3 +12665,58 @@ Start Demo Panel Style CSS
 .header-area.transparent-header {
     background: rgba(0, 0, 0, 0.35) !important;
 }
+
+/* Исправление главного слайдера: показ только 1-го слайда во всю ширину и центрирование */
+.slider-area,
+.rev_slider_wrapper,
+#rev_slider_1_1_wrapper,
+#rev_slider_1_1,
+.rev_slider ul {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 100vh !important;
+    left: 0 !important;
+    margin: 0 !important;
+}
+
+/* Показываем только первый слайд, остальные скрываем, чтобы текст не двоился */
+.rev_slider ul > li {
+    display: none !important;
+}
+
+.rev_slider ul > li:first-child {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-height: 100vh !important;
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+                url('classic-agency.jpg') center/cover no-repeat !important;
+    position: relative !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    padding: 0 20px !important;
+    text-align: center !important;
+}
+
+/* Выравниваем текстовые слои первого слайда строго по центру друг под другом */
+.rev_slider ul > li:first-child .tp-parallax-wrap,
+.rev_slider ul > li:first-child .tp-loop-wrap,
+.rev_slider ul > li:first-child .tp-mask-wrap,
+.rev_slider ul > li:first-child .tp-caption {
+    position: static !important;
+    transform: none !important;
+    width: auto !important;
+    max-width: 750px !important;
+    margin: 8px auto !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    text-align: center !important;
+}
+
+/* Прячем лишнюю картинку-скриншот внутри первого слайда и боковую демо-панель */
+.rev_slider ul > li:first-child img,
+.demo-panel-wrapper {
+    display: none !important;
+}
